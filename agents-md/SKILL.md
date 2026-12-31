@@ -4,7 +4,7 @@ description: >
    Generates or refactors a project's AGENTS.md initialization file following best practices for AI coding agents, including environment setup, exact commands, testing rules, Git policies, and progressive disclosure. Trigger only when explicitly invoked by the user via command (/agents-md). 
    Don't use for general README.md documentation or creating other skills. 
 disable-slash: false
-model-invocation: false
+disable-model-invocation: true
 metadata:
     version: 1.0
 ---

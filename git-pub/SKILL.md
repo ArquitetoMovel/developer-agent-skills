@@ -1,7 +1,7 @@
 ---
 name: git-pub
 description: A command line tool to publish git repositories to GitHub.
-model-invocation: false
+disable-model-invocation: true
 version: 1.0.0
 ---
 
